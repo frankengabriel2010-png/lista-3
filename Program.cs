@@ -1,0 +1,4 @@
+using Escola;
+
+Menu.Exibir();
+
